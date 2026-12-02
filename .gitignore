@@ -1,0 +1,33 @@
+# Operating system
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors and IDEs
+.idea/
+.vscode/
+*.iml
+*.swp
+*~
+
+# Node tooling (if ever added)
+node_modules/
+npm-debug.log*
+.npm/
+
+# Environment and secrets
+.env
+.env.*
+*.pem
+*.key
+*.jks
+*.keystore
+
+# Logs and temporary files
+*.log
+*.tmp
+.cache/
+
+# Build output
+dist/
+build/

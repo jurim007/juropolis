@@ -1,0 +1,60 @@
+# Juropolis website
+
+Source for [juropolis.me](https://juropolis.me), the home of Juropolis and its apps. It is a small static site served with GitHub Pages. There is no build step.
+
+## Pages
+
+| Path | Purpose |
+| --- | --- |
+| `/` | Juropolis home page |
+| `/tvcontrol/` | TVControl app page |
+| `/tvcontrol/privacy/` | TVControl privacy policy (linked from the Google Play listing) |
+
+## Structure
+
+```
+.
+├── index.html
+├── tvcontrol/
+│   ├── index.html
+│   └── privacy/
+│       └── index.html
+├── assets/
+│   ├── style.css
+│   └── favicon.svg
+├── CNAME
+└── .nojekyll
+```
+
+## Run locally
+
+Any static file server works. For example:
+
+```bash
+python3 -m http.server 8000
+```
+
+Then open http://localhost:8000.
+
+## Deploy
+
+1. Push to `main`.
+2. In the repository, open **Settings → Pages**, choose **Deploy from a branch**, and select `main` and `/ (root)`.
+3. Keep `juropolis.me` as the custom domain and enable **Enforce HTTPS**.
+
+### DNS (Namecheap)
+
+- Four `A` records for host `@`, pointing to GitHub Pages' IP addresses (see the [GitHub Pages docs](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site) for the current list).
+- A `CNAME` record for host `www`, pointing to `<github-username>.github.io`.
+
+## Adding screenshots
+
+Put images in `assets/screenshots/` and uncomment the screenshots block in `tvcontrol/index.html`.
+
+## Contact
+
+[support@juropolis.me](mailto:support@juropolis.me)
+
+## License
+
+Copyright (c) 2026 Juropolis. All rights reserved.
