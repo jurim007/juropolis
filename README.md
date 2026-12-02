@@ -21,7 +21,8 @@ Source for [juropolis.me](https://juropolis.me), the home of Juropolis and its a
 │       └── index.html
 ├── assets/
 │   ├── style.css
-│   └── favicon.svg
+│   ├── favicon.svg
+│   └── tvcontrol-logo.png
 ├── CNAME
 └── .nojekyll
 ```
