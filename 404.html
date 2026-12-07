@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Page not found · Juropolis</title>
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#0c0c12">
+  <meta name="color-scheme" content="dark">
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="stylesheet" href="/assets/style.css?v=5">
+  <script>document.documentElement.className = "js"</script>
+</head>
+<body>
+  <div class="scan" aria-hidden="true"></div>
+  <main class="wrap lost">
+    <p class="prompt"><span class="ps1">juropolis@studio<b>:</b><i>~</i>$</span> cd <span id="path">this-page</span></p>
+    <p class="err rise" style="--d:2">bash: cd: <span id="path2">this-page</span>: No such file or directory</p>
+    <h1 class="rise" style="--d:3">404. nothing lives here.</h1>
+    <p class="lede rise" style="--d:4"><span class="c"># </span>it may have moved. tvcontrol now has its own home at tvcontrol.tech.</p>
+    <div class="cta-row rise" style="--d:5">
+      <a class="btn btn-primary" href="/"><span aria-hidden="true">$</span> cd ~</a>
+      <a class="btn btn-ghost" href="https://tvcontrol.tech/">open tvcontrol.tech <span aria-hidden="true">↗</span></a>
+    </div>
+  </main>
+  <nav class="tmux" aria-label="Main">
+    <a class="tmux-session" href="/">[juropolis]</a>
+    <a href="/">0:~</a>
+    <a class="is-active" href="#">1:404</a>
+  </nav>
+  <script>
+    var p = decodeURIComponent(location.pathname).replace(/^\/+|\/+$/g, "") || "this-page";
+    document.getElementById("path").textContent = p;
+    document.getElementById("path2").textContent = p;
+  </script>
+</body>
+</html>

@@ -1,58 +1,241 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="no-js">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Juropolis – simple, free apps</title>
-  <meta name="description" content="Juropolis makes simple, free apps with no ads. Home of TVControl, a clean remote for your TV.">
-  <meta name="theme-color" content="#0a0b14">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Juropolis: a small software studio making apps with no ads or tracking</title>
+  <meta name="description" content="Juropolis is a small software studio making useful apps with no ads, no accounts and no tracking. Home of TVControl, a free phone remote for Android TV, Google TV, LG, Samsung and Roku.">
+  <link rel="canonical" href="https://juropolis.me/">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="author" content="Juropolis">
+  <meta name="theme-color" content="#0c0c12">
+  <meta name="color-scheme" content="dark">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Juropolis">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:title" content="Juropolis: small apps that stay out of your way">
+  <meta property="og:description" content="A small software studio. No ads, no accounts, no tracking. Home of TVControl.">
+  <meta property="og:url" content="https://juropolis.me/">
+  <meta property="og:image" content="https://juropolis.me/assets/img/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="A terminal window showing the Juropolis banner and the line: small apps that stay out of your way">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Juropolis: small apps that stay out of your way">
+  <meta name="twitter:description" content="A small software studio. No ads, no accounts, no tracking. Home of TVControl.">
+  <meta name="twitter:image" content="https://juropolis.me/assets/img/og.jpg">
+
   <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
-  <link rel="stylesheet" href="/assets/style.css">
+  <link rel="icon" type="image/png" sizes="192x192" href="/assets/img/icon-192.png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="manifest" href="/site.webmanifest">
+  <link rel="preload" href="/assets/fonts/noto-sans-mono.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/assets/style.css?v=5">
+  <script>document.documentElement.className = "js"</script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://juropolis.me/#org",
+        "name": "Juropolis",
+        "url": "https://juropolis.me/",
+        "logo": "https://juropolis.me/assets/img/icon-512.png",
+        "email": "support@juropolis.me",
+        "description": "A small software studio making useful apps with no ads, no accounts and no tracking.",
+        "contactPoint": { "@type": "ContactPoint", "email": "support@juropolis.me", "contactType": "customer support" },
+        "sameAs": ["https://github.com/jurim007"]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://juropolis.me/#site",
+        "url": "https://juropolis.me/",
+        "name": "Juropolis",
+        "inLanguage": "en",
+        "publisher": { "@id": "https://juropolis.me/#org" }
+      },
+      {
+        "@type": "MobileApplication",
+        "@id": "https://tvcontrol.tech/#app",
+        "name": "TVControl",
+        "url": "https://tvcontrol.tech/",
+        "description": "A free phone remote for Android TV, Google TV, LG webOS, Samsung Tizen and Roku TVs. No ads, no account and no tracking.",
+        "operatingSystem": "Android 8.0 or later",
+        "applicationCategory": "UtilitiesApplication",
+        "downloadUrl": "https://play.google.com/store/apps/details?id=app.juropolis.tvcontrol",
+        "image": "https://tvcontrol.tech/assets/img/icon-512.png",
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+        "publisher": { "@id": "https://juropolis.me/#org" }
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
-  <div class="wrap">
-    <header class="site-header">
-      <a class="brand" href="/">
-        <img src="/assets/favicon.svg" alt="" width="36" height="36">
-        Juropolis
-      </a>
-      <nav class="nav">
-        <a href="/tvcontrol/">TVControl</a>
-        <a href="mailto:support@juropolis.me">Contact</a>
-      </nav>
-    </header>
+  <a class="skip" href="#main">Skip to content</a>
+  <div class="scan" aria-hidden="true"></div>
 
-    <main>
-      <section class="hero">
-        <h1>Simple apps.<br><span class="accent">No ads. No fuss.</span></h1>
-        <p class="lead">Juropolis builds small, useful apps that respect your time and your privacy. Free to use, with optional support if you like them.</p>
-        <div class="btn-row">
-          <a class="btn primary" href="/tvcontrol/">See TVControl</a>
-          <a class="btn" href="mailto:support@juropolis.me">Get in touch</a>
-        </div>
-      </section>
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero wrap" id="home" aria-labelledby="hero-title">
+      <svg class="banner" viewBox="0 0 70 11" aria-hidden="true" shape-rendering="crispEdges"><g class="b-shadow"><rect x="5.6" y="0.8" width="2" height="2"/><rect x="8.6" y="0.8" width="2" height="2"/><rect x="14.6" y="0.8" width="2" height="2"/><rect x="17.6" y="0.8" width="6" height="2"/><rect x="26.6" y="0.8" width="6" height="2"/><rect x="34.6" y="0.8" width="6" height="2"/><rect x="43.6" y="0.8" width="6" height="2"/><rect x="51.6" y="0.8" width="2" height="2"/><rect x="59.6" y="0.8" width="2" height="2"/><rect x="62.6" y="0.8" width="7" height="2"/><rect x="5.6" y="2.8" width="2" height="2"/><rect x="8.6" y="2.8" width="2" height="2"/><rect x="14.6" y="2.8" width="2" height="2"/><rect x="17.6" y="2.8" width="2" height="2"/><rect x="22.6" y="2.8" width="2" height="2"/><rect x="25.6" y="2.8" width="2" height="2"/><rect x="31.6" y="2.8" width="2" height="2"/><rect x="34.6" y="2.8" width="2" height="2"/><rect x="39.6" y="2.8" width="2" height="2"/><rect x="42.6" y="2.8" width="2" height="2"/><rect x="48.6" y="2.8" width="2" height="2"/><rect x="51.6" y="2.8" width="2" height="2"/><rect x="59.6" y="2.8" width="2" height="2"/><rect x="62.6" y="2.8" width="2" height="2"/><rect x="5.6" y="4.8" width="2" height="2"/><rect x="8.6" y="4.8" width="2" height="2"/><rect x="14.6" y="4.8" width="2" height="2"/><rect x="17.6" y="4.8" width="6" height="2"/><rect x="25.6" y="4.8" width="2" height="2"/><rect x="31.6" y="4.8" width="2" height="2"/><rect x="34.6" y="4.8" width="6" height="2"/><rect x="42.6" y="4.8" width="2" height="2"/><rect x="48.6" y="4.8" width="2" height="2"/><rect x="51.6" y="4.8" width="2" height="2"/><rect x="59.6" y="4.8" width="2" height="2"/><rect x="62.6" y="4.8" width="7" height="2"/><rect x="0.6" y="6.8" width="2" height="2"/><rect x="5.6" y="6.8" width="2" height="2"/><rect x="8.6" y="6.8" width="2" height="2"/><rect x="14.6" y="6.8" width="2" height="2"/><rect x="17.6" y="6.8" width="2" height="2"/><rect x="22.6" y="6.8" width="2" height="2"/><rect x="25.6" y="6.8" width="2" height="2"/><rect x="31.6" y="6.8" width="2" height="2"/><rect x="34.6" y="6.8" width="2" height="2"/><rect x="42.6" y="6.8" width="2" height="2"/><rect x="48.6" y="6.8" width="2" height="2"/><rect x="51.6" y="6.8" width="2" height="2"/><rect x="59.6" y="6.8" width="2" height="2"/><rect x="67.6" y="6.8" width="2" height="2"/><rect x="1.6" y="8.8" width="5" height="2"/><rect x="9.6" y="8.8" width="6" height="2"/><rect x="17.6" y="8.8" width="2" height="2"/><rect x="22.6" y="8.8" width="2" height="2"/><rect x="26.6" y="8.8" width="6" height="2"/><rect x="34.6" y="8.8" width="2" height="2"/><rect x="43.6" y="8.8" width="6" height="2"/><rect x="51.6" y="8.8" width="7" height="2"/><rect x="59.6" y="8.8" width="2" height="2"/><rect x="62.6" y="8.8" width="7" height="2"/></g><g class="b-fill"><rect x="5" y="0" width="2" height="2"/><rect x="8" y="0" width="2" height="2"/><rect x="14" y="0" width="2" height="2"/><rect x="17" y="0" width="6" height="2"/><rect x="26" y="0" width="6" height="2"/><rect x="34" y="0" width="6" height="2"/><rect x="43" y="0" width="6" height="2"/><rect x="51" y="0" width="2" height="2"/><rect x="59" y="0" width="2" height="2"/><rect x="62" y="0" width="7" height="2"/><rect x="5" y="2" width="2" height="2"/><rect x="8" y="2" width="2" height="2"/><rect x="14" y="2" width="2" height="2"/><rect x="17" y="2" width="2" height="2"/><rect x="22" y="2" width="2" height="2"/><rect x="25" y="2" width="2" height="2"/><rect x="31" y="2" width="2" height="2"/><rect x="34" y="2" width="2" height="2"/><rect x="39" y="2" width="2" height="2"/><rect x="42" y="2" width="2" height="2"/><rect x="48" y="2" width="2" height="2"/><rect x="51" y="2" width="2" height="2"/><rect x="59" y="2" width="2" height="2"/><rect x="62" y="2" width="2" height="2"/><rect x="5" y="4" width="2" height="2"/><rect x="8" y="4" width="2" height="2"/><rect x="14" y="4" width="2" height="2"/><rect x="17" y="4" width="6" height="2"/><rect x="25" y="4" width="2" height="2"/><rect x="31" y="4" width="2" height="2"/><rect x="34" y="4" width="6" height="2"/><rect x="42" y="4" width="2" height="2"/><rect x="48" y="4" width="2" height="2"/><rect x="51" y="4" width="2" height="2"/><rect x="59" y="4" width="2" height="2"/><rect x="62" y="4" width="7" height="2"/><rect x="0" y="6" width="2" height="2"/><rect x="5" y="6" width="2" height="2"/><rect x="8" y="6" width="2" height="2"/><rect x="14" y="6" width="2" height="2"/><rect x="17" y="6" width="2" height="2"/><rect x="22" y="6" width="2" height="2"/><rect x="25" y="6" width="2" height="2"/><rect x="31" y="6" width="2" height="2"/><rect x="34" y="6" width="2" height="2"/><rect x="42" y="6" width="2" height="2"/><rect x="48" y="6" width="2" height="2"/><rect x="51" y="6" width="2" height="2"/><rect x="59" y="6" width="2" height="2"/><rect x="67" y="6" width="2" height="2"/><rect x="1" y="8" width="5" height="2"/><rect x="9" y="8" width="6" height="2"/><rect x="17" y="8" width="2" height="2"/><rect x="22" y="8" width="2" height="2"/><rect x="26" y="8" width="6" height="2"/><rect x="34" y="8" width="2" height="2"/><rect x="43" y="8" width="6" height="2"/><rect x="51" y="8" width="7" height="2"/><rect x="59" y="8" width="2" height="2"/><rect x="62" y="8" width="7" height="2"/></g></svg>
 
-      <section class="section">
-        <h2>Apps</h2>
-        <a class="card app-card" href="/tvcontrol/" style="color:inherit">
-          <img src="/assets/tvcontrol-logo.png" alt="TVControl icon">
-          <div>
-            <h3>TVControl</h3>
-            <p>A clean, free remote for Android TV, Google TV, LG webOS, Samsung and Roku.</p>
-          </div>
-        </a>
-      </section>
-    </main>
-
-    <footer class="site-footer">
-      <div class="links">
-        <a href="/tvcontrol/">TVControl</a>
-        <a href="/tvcontrol/privacy/">Privacy policy</a>
-        <a href="mailto:support@juropolis.me">support@juropolis.me</a>
+      <p class="prompt"><span class="ps1">juropolis@studio<b>:</b><i>~</i>$</span> <span class="cmd" data-type>cat motto.txt</span></p>
+      <h1 id="hero-title" class="motto rise" style="--d:13">small apps that<br>stay out of your way<span class="cursor" aria-hidden="true"></span></h1>
+      <p class="lede rise" style="--d:14"><span class="c"># </span>a small software studio. we write apps that do one thing well, with no ads, no accounts and no tracking. every feature is free. if you like an app, you can chip in once.</p>
+      <div class="cta-row rise" style="--d:15">
+        <a class="btn btn-primary" href="#apps"><span aria-hidden="true">$</span> cd ~/apps</a>
+        <a class="btn btn-ghost" href="mailto:support@juropolis.me"><span aria-hidden="true">$</span> mail us</a>
       </div>
-      <p>&copy; <span id="year">2026</span> Juropolis. All rights reserved.</p>
+    </section>
+
+    <!-- neofetch -->
+    <section class="wrap section-tight" aria-label="Juropolis at a glance">
+      <div class="term reveal">
+        <div class="term-bar"><span class="term-title">juropolis@studio: ~</span><span class="term-ctl" aria-hidden="true">–&nbsp;&nbsp;□&nbsp;&nbsp;×</span></div>
+        <div class="term-body">
+          <p class="prompt"><span class="ps1">juropolis@studio<b>:</b><i>~</i>$</span> <span class="cmd" data-type>neofetch</span></p>
+          <div class="fetch">
+            <svg class="fetch-logo" viewBox="0 0 16 23" aria-hidden="true" shape-rendering="crispEdges"><g class="b-shadow"><rect x="3.6" y="6.8" width="9" height="2"/><rect x="9.6" y="8.8" width="3" height="2"/><rect x="9.6" y="10.8" width="3" height="2"/><rect x="9.6" y="12.8" width="3" height="2"/><rect x="9.6" y="14.8" width="3" height="2"/><rect x="1.6" y="16.8" width="3" height="2"/><rect x="9.6" y="16.8" width="3" height="2"/><rect x="2.6" y="18.8" width="3" height="2"/><rect x="8.6" y="18.8" width="3" height="2"/><rect x="3.6" y="20.8" width="7" height="2"/><rect x="12.6" y="0.8" width="3" height="2"/><rect x="12.6" y="2.8" width="3" height="2"/></g><g class="b-fill"><rect x="3" y="6" width="9" height="2"/><rect x="9" y="8" width="3" height="2"/><rect x="9" y="10" width="3" height="2"/><rect x="9" y="12" width="3" height="2"/><rect x="9" y="14" width="3" height="2"/><rect x="1" y="16" width="3" height="2"/><rect x="9" y="16" width="3" height="2"/><rect x="2" y="18" width="3" height="2"/><rect x="8" y="18" width="3" height="2"/><rect x="3" y="20" width="7" height="2"/></g><g class="b-dot"><rect x="12" y="0" width="3" height="2"/><rect x="12" y="2" width="3" height="2"/></g></svg>
+            <dl class="fetch-info">
+              <div class="fetch-head"><dt class="sr">name</dt><dd><b>juropolis</b>@<b>studio</b></dd></div>
+              <div class="fetch-rule" aria-hidden="true">----------------</div>
+              <div><dt>type</dt><dd>small software studio</dd></div>
+              <div><dt>apps</dt><dd>1 (tvcontrol)</dd></div>
+              <div><dt>platform</dt><dd>android</dd></div>
+              <div><dt>ads</dt><dd>0</dd></div>
+              <div><dt>accounts</dt><dd>0</dd></div>
+              <div><dt>trackers</dt><dd>0</dd></div>
+              <div><dt>price</dt><dd>free, every feature</dd></div>
+              <div><dt>source</dt><dd><a href="https://github.com/jurim007" rel="noopener">github.com/jurim007</a></dd></div>
+              <div><dt>contact</dt><dd><a href="mailto:support@juropolis.me">support@juropolis.me</a></dd></div>
+              <div class="swatches" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+            </dl>
+          </div>
+        </div>
+      </div>
+
+      <ul class="boot" aria-label="What every Juropolis app promises">
+        <li class="reveal"><span class="ok">[  OK  ]</span> Reached target <b>no-ads</b>.</li>
+        <li class="reveal"><span class="ok">[  OK  ]</span> Stopped <b>tracking.service</b>. It's never coming back.</li>
+        <li class="reveal"><span class="ok">[  OK  ]</span> Removed <b>accounts.target</b>. No sign-up, no login.</li>
+        <li class="reveal"><span class="ok">[  OK  ]</span> Started <b>every-feature-free.service</b>.</li>
+      </ul>
+    </section>
+
+    <!-- Apps -->
+    <section class="wrap section" id="apps" aria-labelledby="apps-title">
+      <p class="prompt"><span class="ps1">juropolis@studio<b>:</b><i>~</i>$</span> <span class="cmd" data-type>ls -l apps/</span></p>
+      <h2 id="apps-title" class="sr">Apps</h2>
+      <pre class="ls reveal" aria-label="App list">total 1
+<span class="perm">drwxr-xr-x</span>  android  free  open-source  <a href="https://tvcontrol.tech/" class="dir">tvcontrol/</a></pre>
+
+      <p class="prompt"><span class="ps1">juropolis@studio<b>:</b><i>~</i>$</span> <span class="cmd" data-type>cat apps/tvcontrol/README.md</span></p>
+
+      <article class="term app reveal spot" aria-labelledby="tvcontrol-title">
+        <div class="term-bar"><span class="term-title">README.md · tvcontrol</span><span class="term-ctl" aria-hidden="true">–&nbsp;&nbsp;□&nbsp;&nbsp;×</span></div>
+        <div class="term-body app-grid">
+          <div class="app-copy">
+            <div class="app-id">
+              <img src="/assets/tvcontrol-logo.png" width="64" height="64" alt="TVControl app icon">
+              <div>
+                <h3 id="tvcontrol-title"><span class="c" aria-hidden="true"># </span>TVControl</h3>
+                <p class="tag">android · free · open source</p>
+              </div>
+            </div>
+            <p class="app-pitch">One remote for every TV in your home. TVControl turns your Android phone into a remote for <b>Android TV</b>, <b>Google TV</b>, <b>LG</b>, <b>Samsung</b> and <b>Roku</b>, with a D-pad or touchpad, app shortcuts, typing and voice search.</p>
+            <ul class="dash">
+              <li>talks to your TV over your own Wi-Fi. nothing goes through our servers.</li>
+              <li>save every TV in the house and switch in one tap.</li>
+              <li>the source code is public on GitHub.</li>
+            </ul>
+            <div class="cta-row">
+              <a class="btn btn-primary" href="https://tvcontrol.tech/">open tvcontrol.tech <span aria-hidden="true">↗</span></a>
+              <a class="btn btn-ghost" href="https://play.google.com/store/apps/details?id=app.juropolis.tvcontrol" rel="noopener">get it on google play</a>
+            </div>
+          </div>
+          <div class="app-visual" aria-hidden="true">
+            <figure class="phone phone-back" data-depth="0.5">
+              <img src="/assets/img/touchpad-sm.webp" width="350" height="750" alt="" loading="lazy">
+            </figure>
+            <figure class="phone phone-front" data-depth="1">
+              <img src="/assets/img/remote.webp" width="700" height="1501" alt="" loading="lazy">
+            </figure>
+          </div>
+        </div>
+      </article>
+
+      <p class="comment reveal"><span class="c">#</span> that's it for now. tvcontrol is our first app. the next one shows up here when it ships.</p>
+    </section>
+
+    <!-- Rules -->
+    <section class="wrap section" id="rules" aria-labelledby="rules-title">
+      <p class="prompt"><span class="ps1">juropolis@studio<b>:</b><i>~</i>$</span> <span class="cmd" data-type>cat RULES</span></p>
+      <h2 id="rules-title" class="section-title reveal">four rules we don't bend.</h2>
+      <ol class="rules">
+        <li class="rule reveal">
+          <span class="rule-num">01</span>
+          <div>
+            <h3>no ads. ever.</h3>
+            <p>your screen is for the thing you opened the app to do. not for banners, pop-ups or "watch this to continue".</p>
+          </div>
+        </li>
+        <li class="rule reveal">
+          <span class="rule-num">02</span>
+          <div>
+            <h3>no accounts, no tracking.</h3>
+            <p>you don't sign up, and we don't run analytics. if an app doesn't need your data to work, it never sees it.</p>
+          </div>
+        </li>
+        <li class="rule reveal">
+          <span class="rule-num">03</span>
+          <div>
+            <h3>every feature is free.</h3>
+            <p>nothing hides behind a paywall or a subscription. there's an optional one-time purchase if you want to support the work, and it never unlocks a feature.</p>
+          </div>
+        </li>
+        <li class="rule reveal">
+          <span class="rule-num">04</span>
+          <div>
+            <h3>small on purpose.</h3>
+            <p>one job, done well. buttons that can't do anything are hidden, and settings stay where you'd look for them.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- Contact -->
+    <section class="wrap section contact" id="contact" aria-labelledby="contact-title">
+      <p class="prompt"><span class="ps1">juropolis@studio<b>:</b><i>~</i>$</span> <span class="cmd" data-type>mail support@juropolis.me</span></p>
+      <h2 id="contact-title" class="section-title reveal">a question, a bug, or a tv that won't pair?</h2>
+      <p class="lede reveal"><span class="c"># </span>write to us. a human reads it.</p>
+      <a class="mail reveal" href="mailto:support@juropolis.me">support@juropolis.me<span class="cursor" aria-hidden="true"></span></a>
+    </section>
+
+    <footer class="wrap site-footer">
+      <p class="prompt"><span class="ps1">juropolis@studio<b>:</b><i>~</i>$</span> exit</p>
+      <p class="c">logout</p>
+      <p class="foot">
+        <span>© <span id="year">2026</span> juropolis</span>
+        <a href="https://tvcontrol.tech/">tvcontrol</a>
+        <a href="https://github.com/jurim007" rel="noopener">github</a>
+        <a href="mailto:support@juropolis.me">support@juropolis.me</a>
+      </p>
     </footer>
-  </div>
-  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+  </main>
+
+  <nav class="tmux" aria-label="Main">
+    <a class="tmux-session" href="#home">[juropolis]</a>
+    <a href="#home" data-win="home">0:~</a>
+    <a href="#apps" data-win="apps">1:apps</a>
+    <a href="#rules" data-win="rules">2:rules</a>
+    <a href="#contact" data-win="contact">3:mail</a>
+    <span class="tmux-right" aria-hidden="true">"studio" <span id="clock">00:00</span></span>
+  </nav>
+
+  <script src="/assets/main.js?v=5" defer></script>
 </body>
 </html>

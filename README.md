@@ -7,25 +7,28 @@ Source for [juropolis.me](https://juropolis.me), the home of Juropolis and its a
 | Path | Purpose |
 | --- | --- |
 | `/` | Juropolis home page |
-| `/tvcontrol/` | TVControl app page |
-| `/tvcontrol/privacy/` | TVControl privacy policy (linked from the Google Play listing) |
+| `/tvcontrol/` | Redirects to [tvcontrol.tech](https://tvcontrol.tech/), TVControl's own site |
+| `/404.html` | Not-found page (GitHub Pages serves it automatically) |
+
+Privacy policies live on each app's own site (for example `tvcontrol.tech/privacy/`).
 
 ## Structure
 
 ```
 .
 ├── index.html
-├── tvcontrol/
-│   ├── index.html
-│   └── privacy/
-│       └── index.html
-├── assets/
-│   ├── style.css
-│   ├── favicon.svg
-│   └── tvcontrol-logo.png
-├── CNAME
-└── .nojekyll
+├── 404.html
+├── tvcontrol/index.html     redirect to tvcontrol.tech
+├── robots.txt, sitemap.xml, site.webmanifest, apple-touch-icon.png
+└── assets/
+    ├── style.css, main.js
+    ├── favicon.svg          Juropolis mark
+    ├── tvcontrol-logo.png   TVControl app icon
+    ├── fonts/               Noto Sans Mono, Latin + box-drawing subset (OFL, self-hosted)
+    └── img/                 icons, og.jpg share image, app screenshots
 ```
+
+Fonts are self-hosted so the site makes no third-party requests.
 
 ## Run locally
 
@@ -47,10 +50,6 @@ Then open http://localhost:8000.
 
 - Four `A` records for host `@`, pointing to GitHub Pages' IP addresses (see the [GitHub Pages docs](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/managing-a-custom-domain-for-your-github-pages-site) for the current list).
 - A `CNAME` record for host `www`, pointing to `<github-username>.github.io`.
-
-## Adding screenshots
-
-Put images in `assets/screenshots/` and uncomment the screenshots block in `tvcontrol/index.html`.
 
 ## Contact
 
