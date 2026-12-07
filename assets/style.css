@@ -98,7 +98,7 @@ b { font-weight: 700; color: var(--fg); }
   width: 100%;
   max-width: var(--wrap);
   margin: 0 auto;
-  padding: 0 24px;
+  padding: 0 max(24px, env(safe-area-inset-right)) 0 max(24px, env(safe-area-inset-left));
 }
 
 .c { color: var(--dim); }
@@ -108,10 +108,9 @@ b { font-weight: 700; color: var(--fg); }
 .prompt {
   margin: 0 0 14px;
   color: var(--fg);
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
+  overflow-wrap: anywhere;
 }
+.ps1 { white-space: nowrap; }
 .ps1 { color: var(--ok); font-weight: 600; }
 .ps1 b { color: var(--fg); font-weight: 400; }
 .ps1 i { color: var(--accent); font-style: normal; }
@@ -188,6 +187,8 @@ b { font-weight: 700; color: var(--fg); }
   font-weight: 700;
   margin-bottom: 24px;
 }
+.motto .l { display: block; }
+.nw { white-space: nowrap; }
 .motto .cursor { width: 0.5em; height: 0.82em; vertical-align: -0.04em; }
 .lede {
   max-width: 44em;
@@ -316,18 +317,18 @@ b { font-weight: 700; color: var(--fg); }
 .dash li { padding-left: 2ch; text-indent: -2ch; }
 .dash li::before { content: "- "; color: var(--accent); }
 
-.app-visual { position: relative; min-height: 440px; }
+.app-visual { position: relative; width: 100%; max-width: 420px; aspect-ratio: 1 / 1.08; margin: 0 auto; align-self: center; }
 .phone {
   position: absolute;
-  border-radius: 30px;
-  padding: 6px;
   background: #1c1d2e;
   box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.08), 0 40px 80px -20px rgba(2, 2, 12, 0.85);
   will-change: transform;
 }
-.phone img { border-radius: 24px; width: 100%; }
-.phone-front { width: 216px; left: 50%; top: 4%; margin-left: -70px; rotate: 4deg; z-index: 2; }
-.phone-back { width: 180px; left: 50%; top: 14%; margin-left: -175px; rotate: -7deg; opacity: 0.7; }
+.phone img { width: 100%; }
+.phone { border-radius: 13%/6%; padding: 2.4%; }
+.phone img { border-radius: 11%/5%; }
+.phone-front { width: 50%; left: 40%; top: 0; rotate: 4deg; z-index: 2; }
+.phone-back { width: 42%; left: 8%; top: 9%; rotate: -7deg; opacity: 0.7; }
 
 .comment { margin-top: 22px; color: var(--muted); font-size: 15px; }
 
@@ -449,32 +450,66 @@ b { font-weight: 700; color: var(--fg); }
 
 /* ---------- Responsive ---------- */
 
-@media (max-width: 860px) {
-  .app-grid { grid-template-columns: 1fr; }
-  .app-visual { min-height: 380px; order: -1; margin-bottom: -16px; }
+/* Tablets: keep the README window two-up, just tighter. */
+@media (max-width: 1024px) {
+  .app-grid { grid-template-columns: 1fr minmax(0, 0.85fr); gap: 24px; }
+  .app-id h3 { font-size: 24px; }
 }
 
+@media (max-width: 760px) {
+  .section { padding-top: 88px; }
+  .app-grid { grid-template-columns: 1fr; gap: 8px; }
+  .app-visual { order: -1; max-width: 340px; margin-bottom: -12px; }
+}
+
+/* Phones */
 @media (max-width: 620px) {
   body { font-size: 15px; }
-  .wrap { padding: 0 16px; }
-  .fetch { grid-template-columns: 1fr; gap: 18px; }
-  .fetch-logo { width: 96px; }
-  .fetch-info { font-size: 14px; }
-  .ps1 { font-weight: 500; }
+  .wrap { padding-left: max(16px, env(safe-area-inset-left)); padding-right: max(16px, env(safe-area-inset-right)); }
+  .hero { padding-top: 40px; padding-bottom: 48px; }
+  .banner { margin-bottom: 28px; }
+  .motto { font-size: clamp(30px, 9vw, 40px); line-height: 1.08; }
+  .motto .l { display: inline; }
+  .lede { margin-bottom: 26px; }
+  .host { display: none; }
   .prompt { font-size: 14px; }
-  .btn { flex: 1 1 auto; justify-content: center; }
-  .app-visual { min-height: 320px; }
-  .phone-front { width: 168px; margin-left: -56px; }
-  .phone-back { width: 140px; margin-left: -140px; }
+  .ps1 { font-weight: 500; }
+  .term-body { padding: 18px 16px; }
+  .term-ctl { right: 12px; }
+  .term-title { max-width: 60%; }
+  .fetch { grid-template-columns: 1fr; gap: 16px; }
+  .fetch-logo { width: 84px; }
+  .fetch-info { font-size: 14px; }
+  .fetch-info dt { min-width: 6.2em; }
   .boot, .ls, .comment { font-size: 13.5px; }
   .ls { white-space: pre-wrap; }
-  .tmux { font-size: 13px; padding-left: 4px; }
+  .section { padding-top: 72px; }
+  .section-title { margin-bottom: 22px; }
+  .btn { flex: 1 1 auto; justify-content: center; }
+  .app-visual { max-width: 300px; }
+  .app-id img { width: 56px; height: 56px; border-radius: 14px; }
+  .app-id h3 { font-size: 22px; }
+  .app-pitch { font-size: 15px; }
+  .dash { font-size: 14px; }
+  .rule { grid-template-columns: 1fr; gap: 2px; padding: 22px 0; }
+  .rule-num { padding-top: 0; font-size: 13px; }
+  .mail { font-size: clamp(20px, 7.4vw, 30px); }
+  .contact { padding-bottom: 64px; }
+  .tmux { font-size: 13px; padding-left: max(4px, env(safe-area-inset-left)); }
   .tmux a { padding: 0 6px; }
   .tmux-right { display: none; }
 }
 
-@media (max-width: 380px) {
+@media (max-width: 360px) {
   .tmux-session { display: none; }
+  .btn { padding: 0 14px; }
+}
+
+/* Short landscape phones: don't let the hero eat the whole screen. */
+@media (max-height: 500px) and (orientation: landscape) {
+  .hero { padding-top: 28px; padding-bottom: 36px; }
+  .banner { width: min(100%, 420px); margin-bottom: 20px; }
+  .motto { font-size: clamp(28px, 5vw, 44px); }
 }
 
 @media (prefers-reduced-motion: reduce) {
