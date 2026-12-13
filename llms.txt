@@ -1,0 +1,14 @@
+# Juropolis
+
+> Juropolis is a small software studio making Android apps with no ads, no accounts and no tracking. Every feature is free; an optional one-time purchase supports the work.
+
+## Apps
+
+- [TVControl](https://tvcontrol.tech/): a free phone remote for Android TV, Google TV, LG webOS, Samsung Tizen and Roku TVs. Works over your own Wi-Fi with a D-pad or touchpad, app shortcuts, typing and voice search. Open source.
+- [TVControl on Google Play](https://play.google.com/store/apps/details?id=app.juropolis.tvcontrol)
+
+## Studio
+
+- [Home page](https://juropolis.me/): the studio's apps and the four rules every app follows (no ads, no accounts or tracking, every feature free, small on purpose).
+- [Source code](https://github.com/jurim007)
+- Contact: support@juropolis.me

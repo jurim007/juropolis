@@ -19,11 +19,11 @@ Privacy policies live on each app's own site (for example `tvcontrol.tech/privac
 ├── index.html
 ├── 404.html
 ├── tvcontrol/index.html     redirect to tvcontrol.tech
-├── robots.txt, sitemap.xml, site.webmanifest, apple-touch-icon.png
+├── robots.txt, sitemap.xml, llms.txt, site.webmanifest, apple-touch-icon.png
 └── assets/
     ├── style.css, main.js
     ├── favicon.svg          Juropolis mark
-    ├── tvcontrol-logo.png   TVControl app icon
+    ├── tvcontrol-logo.png   TVControl app icon (512px source; the page uses img/tvcontrol-logo.webp)
     ├── fonts/               Noto Sans Mono, Latin + box-drawing subset (OFL, self-hosted)
     └── img/                 icons, og.jpg share image, app screenshots
 ```
